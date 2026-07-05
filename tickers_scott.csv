@@ -1,0 +1,9 @@
+ticker,company,fake_ticker,fake_company,sector_hint,owner
+PM,Philip Morris,SX01,Veyra Consumer Holdings,Consumer Defensive,Scott
+PEP,PepsiCo,SX02,Northvale Foods Group,Consumer Staples,Scott
+TJX,TJX Companies,SX03,Ridgeway Retail Group,Consumer Discretionary,Scott
+BLK,BlackRock,SX04,Ardent Global Capital,Financial Services,Scott
+HBAN,Huntington Bank,SX05,Lakebridge Bancorp,Financial Services,Scott
+AMZN,Amazon,SX06,Cloudmere Commerce & Infrastructure,Technology & Consumer Discretionary,Scott
+GOOGL,Alphabet / Google,SX07,Asterion Digital Networks,Technology & Communication Services,Scott
+CL,Colgate,SX08,Banyan Consumer Products,Consumer Staples,Scott

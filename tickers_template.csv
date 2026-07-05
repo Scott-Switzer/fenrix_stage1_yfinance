@@ -1,0 +1,3 @@
+ticker,company,fake_ticker,fake_company,sector_hint,owner
+AAPL,Example Real Company,SX09,Example Fake Company Name,Technology,YourName
+MSFT,Example Real Company 2,SX10,Example Fake Company Name 2,Technology,YourName
